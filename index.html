@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>WeatherNow — Weather Dashboard</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<div class="app">
+    <h1 class="title">🌤️ Weather<span class="accent">Now</span></h1>
+    <div class="search-bar">
+        <input type="text" id="city" class="input" placeholder="Enter city name..." value="London">
+        <button class="btn btn-primary" onclick="fetchWeather()">🔍 Search</button>
+        <button class="btn btn-sm" onclick="getLocation()">📍 My Location</button>
+    </div>
+    <div class="loading hidden" id="loading">⏳ Loading...</div>
+    <div class="weather-card hidden" id="weather-card">
+        <div class="weather-main">
+            <div class="weather-icon" id="icon">🌤️</div>
+            <div class="weather-temp"><span id="temp">--</span>°C</div>
+            <div class="weather-desc" id="desc">--</div>
+            <div class="weather-city" id="city-name">--</div>
+        </div>
+        <div class="weather-details" id="details"></div>
+    </div>
+    <div class="forecast hidden" id="forecast">
+        <h3>📅 5-Day Forecast</h3>
+        <div class="forecast-grid" id="forecast-grid"></div>
+    </div>
+</div>
+<script src="app.js"></script>
+</body></html>
